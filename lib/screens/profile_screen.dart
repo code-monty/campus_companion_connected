@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 /// Student Profile screen opened from Home using stack navigation.
 class ProfileScreen extends StatelessWidget {

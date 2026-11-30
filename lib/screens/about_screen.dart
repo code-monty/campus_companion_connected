@@ -1,4 +1,4 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
 
 import '../services/community_profile_service.dart';
 import '../widgets/app_drawer.dart';
@@ -84,7 +84,7 @@ class AboutScreen extends StatelessWidget {
                 children: [
                   ListTile(
                     leading: Icon(Icons.navigation_outlined),
-                    title: Text('Navigation (Lab 5)'),
+                    title: Text('Navigation'),
                     subtitle: Text(
                       'Drawer navigation between Home & About, and stack navigation to Profile.',
                     ),
@@ -92,7 +92,7 @@ class AboutScreen extends StatelessWidget {
                   Divider(height: 1),
                   ListTile(
                     leading: Icon(Icons.list_alt_outlined),
-                    title: Text('Campus Resources (Lab 6)'),
+                    title: Text('Campus Resources'),
                     subtitle: Text(
                       'Scrollable campus resource directory passing structured data to details.',
                     ),
@@ -100,7 +100,7 @@ class AboutScreen extends StatelessWidget {
                   Divider(height: 1),
                   ListTile(
                     leading: Icon(Icons.cloud_download_outlined),
-                    title: Text('Community API (Lab 7)'),
+                    title: Text('Community API'),
                     subtitle: Text(
                       'Live profile fetching from randomuser.me with refresh, loading, and error handling.',
                     ),
