@@ -1,24 +1,21 @@
-# Campus Companion: Connected Campus Hub
-
-**Course:** DCIT 26 - Application Development and Emerging Technologies   
-**Assessment:** Finals Practical Laboratory Examination (Laboratory Activities 5–8)  
+# Campus Companion: Connected Campus Hub - DCIT 26 - Application Development and Emerging Technologies - Finals Practical Laboratory Examination
 **Group Name:** `Code2Care`  
-**GitHub Repository:** `<INSERT_GITHUB_REPOSITORY_URL>`
+**GitHub Repository:** `https://github.com/code-monty/campus_companion_connected.git`
 
 ---
 
 ## Overview
 
-**Campus Companion: Connected Campus Hub** is a Flutter application built from scratch for the DCIT 26 Finals Practical Laboratory Examination. It expands the Campus Companion theme with multi-screen navigation, structured campus resource data passing, live web API integration, and Git/GitHub version control:
+**Campus Companion: Connected Campus Hub** is a Flutter application built for the DCIT 26 Finals Practical Laboratory Examination. It expands the Campus Companion theme with multi-screen navigation, structured campus resource data passing, live web API integration, and Git/GitHub version control:
 
-- **Navigation (Lab 5):**
+- **Navigation:**
   - Distinct **Home**, **Profile**, and **About** screens.
   - Navigation `Drawer` (`lib/widgets/app_drawer.dart`) with working entries for **Home** and **About**.
   - Stack-style navigation (`Navigator.push` / `Navigator.pop`) from **Home** to **Profile**.
-- **Campus Resources List & Details (Lab 6):**
+- **Campus Resources List & Details:**
   - Scrollable list of 5 structured `CampusResource` items (`RES-101` to `RES-105`) on **Home**.
   - Selecting a resource passes its `CampusResource` data to `ResourceDetailScreen` and displays its resource ID, title, description, rating, location, and operating hours.
-- **Community Profile from Web API (Lab 7):**
+- **Community Profile from Web API:**
   - Asynchronous `http.get` request (`async`/`await`) to `https://randomuser.me/api` via `CommunityProfileService`.
   - Displays profile image and full name with a **Refresh** action.
   - Tapping the profile card/image opens `CommunityProfileDetailScreen` showing `email`, `phone`, `city/country`, `username`, and `UUID`.
@@ -58,13 +55,11 @@
 
 ## Group Roster and Member Contribution Map
 
-> **Note:** Replace the placeholder names and student numbers below with your actual group members before submission.
-
 | No. | Member Name | Student Number | Assigned Feature / File Handled |
 | --- | --- | --- | --- |
-| 1 | `<Member 1 Name>` | `<Student No.>` | App entry point & theme (`lib/main.dart`), Navigation Drawer (`lib/widgets/app_drawer.dart`), Profile & About screens (`lib/screens/profile_screen.dart`, `lib/screens/about_screen.dart`), GitHub repo setup & `README.md` |
-| 2 | `<Member 2 Name>` | `<Student No.>` | Home Screen (`lib/screens/home_screen.dart`), Campus Resource model (`lib/models/campus_resource.dart`), Resource Detail screen (`lib/screens/resource_detail_screen.dart`) |
-| 3 | `<Member 3 Name>` | `<Student No.>` | Community Profile API model & service (`lib/models/community_profile.dart`, `lib/services/community_profile_service.dart`), Community Profile Detail screen (`lib/screens/community_profile_detail_screen.dart`), Android Internet permission (`android/app/src/main/AndroidManifest.xml`), tests (`test/widget_test.dart`), & `evidence/` |
+| 1 | `Angelo M. Monterroyo` | `202403058` | App entry point & theme (`lib/main.dart`), Navigation Drawer (`lib/widgets/app_drawer.dart`), Profile & About screens (`lib/screens/profile_screen.dart`, `lib/screens/about_screen.dart`), GitHub repo setup & `README.md` |
+| 2 | `Karl Josh D. Pelina` | `202402869` | Home Screen (`lib/screens/home_screen.dart`), Campus Resource model (`lib/models/campus_resource.dart`), Resource Detail screen (`lib/screens/resource_detail_screen.dart`) |
+| 3 | `Jose Michael Angelo B. Paredes` | `202402551` | Community Profile API model & service (`lib/models/community_profile.dart`, `lib/services/community_profile_service.dart`), Community Profile Detail screen (`lib/screens/community_profile_detail_screen.dart`), Android Internet permission (`android/app/src/main/AndroidManifest.xml`), tests (`test/widget_test.dart`), & `evidence/` |
 
 ---
 
