@@ -1,6 +1,6 @@
 # Campus Companion: Connected Campus Hub - DCIT 26 - Application Development and Emerging Technologies - Finals Practical Laboratory Examination
-**Group Name:** `Code2Care`  
-**GitHub Repository:** `https://github.com/code-monty/campus_companion_connected.git`
+**Group Name:** Code2Care  
+**GitHub Repository:** https://github.com/code-monty/campus_companion_connected.git
 
 ---
 
